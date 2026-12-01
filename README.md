@@ -41,23 +41,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-| ⭐ Project | Apa itu? | Tech |
-|---|---|---|
-| [**github-core-forge**](https://github.com/bowxxx/github-core-forge) | 🛠️ GitHub-compatible git forge dalam 1 proses Node.js — git smart HTTP, REST v3, GraphQL v4 & MCP, stdlib only, 120/120 conformance | TypeScript |
-| [**gta6**](https://github.com/bowxxx/gta6) | 🎮 **Solmar Bay** — open-world crime game: kota, mobil, polisi, misi & cerita, HUD + minimap | JavaScript |
-| [**pirate-game**](https://github.com/bowxxx/pirate-game) | 🏴‍☠️ **BLACKTIDE — Captain of the Coral Sea** — game bajak laut | TypeScript |
-| [**physics-sandbox-game**](https://github.com/bowxxx/physics-sandbox-game) | 🧪 **TUMBLEWORKS** — physics sandbox 2D, engine verlet buatan sendiri, 12 tools | JavaScript |
-| [**two-player-fighting-game**](https://github.com/bowxxx/two-player-fighting-game) | 🔥 **EMBER CLASH** — game fighting 2 pemain | JavaScript |
-| [**rubiks-cube-solver**](https://github.com/bowxxx/rubiks-cube-solver) | 🧊 Solver Rubik Kociemba Two-Phase, 3-axis | TypeScript |
-| [**csv-reader-speed**](https://github.com/bowxxx/csv-reader-speed) | ⚡ CSV reader 6x lebih cepat, hasil identik | JavaScript |
-| [**diff-speed**](https://github.com/bowxxx/diff-speed) | ⚡ Diff 2.1x lebih cepat, hasil identik | JavaScript |
-| [**token-launch-radar**](https://github.com/bowxxx/token-launch-radar) | 📡 198 pre-token protocols, ranking + farm plan | TypeScript |
-| [**gta6-trophy-rarity**](https://github.com/bowxxx/gta6-trophy-rarity) | 🏆 Forecaster rarity trophy GTA VI, dilution-aware | TypeScript |
-| [**astral-vanguard**](https://github.com/bowxxx/astral-vanguard) | 🚀 **ASTRAL VANGUARD** — space shooter / bullet-hell, HTML5 Canvas + WebAudio | JavaScript |
-| [**sokoban-solver**](https://github.com/bowxxx/sokoban-solver) | 📦 Sokoban solver push-optimal, A* + deadlock pruning | TypeScript |
-
 > 🔎 Lihat semua 57+ repo publik di [**github.com/bowxxx?tab=repositories**](https://github.com/bowxxx?tab=repositories)
 
 ---
