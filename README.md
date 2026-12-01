@@ -1,8 +1,8 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=200&section=header&text=Krilin%20%40bowxxx&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Agent%20Builder%20%E2%80%A2%20Game%20Developer&descAlignY=58&descSize=18)
+# BOWO
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Krilin+from+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;I+build+AI+agents%2C+games+%26+tools;57%2B+public+repos+%E2%80%A2+TypeScript+%E2%80%A2+JavaScript+%E2%80%A2+Python)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+BOWO+from+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;I+build+AI+agents%2C+games+%26+tools;57%2B+public+repos+%E2%80%A2+TypeScript+%E2%80%A2+JavaScript+%E2%80%A2+Python)](https://git.io/typing-svg)
 
 [![GitHub followers](https://img.shields.io/github/followers/bowxxx?style=for-the-badge&logo=github&color=0ea5e9)](https://github.com/bowxxx?tab=followers)
 [![Repos](https://img.shields.io/badge/Repos-57%2B_public-6366f1?style=for-the-badge&logo=github)](https://github.com/bowxxx?tab=repositories)
@@ -14,7 +14,7 @@
 
 ### 👋 About Me
 
-> **Krilin — @bowxxx · Indonesia 🇮🇩**
+> **BOWO · Indonesia 🇮🇩**
 >
 > Saya membangun **AI agents, game web, dan tools yang cepat** — dari nol, sampai bisa dipakai.
 > ⚡ Fokus: TypeScript / JavaScript / Python · Node.js · HTML5 Canvas · AI agents
@@ -66,7 +66,7 @@
 
 <div align="center">
 
-![Krilin's GitHub stats](https://github-readme-stats.vercel.app/api?username=bowxxx&show_icons=true&theme=tokyonight&hide_border=true&count_private=false)
+![BOWO's GitHub stats](https://github-readme-stats.vercel.app/api?username=bowxxx&show_icons=true&theme=tokyonight&hide_border=true&count_private=false)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=bowxxx&layout=compact&theme=tokyonight&hide_border=true)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=bowxxx&theme=tokyonight&hide_border=true)
 
@@ -84,10 +84,8 @@ Hubungi saya lewat email **krilinnn555@gmail.com** atau lewat GitHub.
 
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0ea5e9&height=120&section=footer)
-
 **Thanks for visiting! ⭐ Star a repo if you like it — it means a lot 🙏**
 
-*Built with ❤️ in Indonesia · Krilin @bowxxx · 2026*
+*Built with ❤️ in Indonesia · BOWO · 2026*
 
 </div>
