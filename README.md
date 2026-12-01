@@ -6,7 +6,6 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/bowxxx?style=for-the-badge&logo=github&color=0ea5e9)](https://github.com/bowxxx?tab=followers)
 [![Repos](https://img.shields.io/badge/Repos-57%2B_public-6366f1?style=for-the-badge&logo=github)](https://github.com/bowxxx?tab=repositories)
-[![Available for freelance](https://img.shields.io/badge/Available-For_Freelance-22c55e?style=for-the-badge&logo=handshake)](https://github.com/bowxxx?tab=repositories)
 [![Indonesia](https://img.shields.io/badge/From-Indonesia-ff0000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2Zz48L3N2Zz4=)](https://github.com/bowxxx)
 
 </div>
@@ -18,8 +17,6 @@
 > **Krilin — @bowxxx · Indonesia 🇮🇩**
 >
 > Saya membangun **AI agents, game web, dan tools yang cepat** — dari nol, sampai bisa dipakai.
->
-> 💼 **Open for freelance** — website, game web, bot & automasi, AI agent, dan video Shorts AI.
 > ⚡ Fokus: TypeScript / JavaScript / Python · Node.js · HTML5 Canvas · AI agents
 > 🎯 Saat ini: Codegeist 2026 (Atlassian Forge + Rovo) & puluhan bounty build di make.fun
 
@@ -79,18 +76,9 @@
 
 ---
 
-### 💼 Freelance — Hire Me
+### 📩 Kontak
 
-Saya terima jasa dari rumah, kerja remote:
-
-- 🌐 **Website / Landing Page UMKM** — mulai Rp350rb
-- 🧩 **Web App & Tools Custom** — mulai Rp750rb
-- 🎮 **Game Web HTML5** — mulai Rp500rb
-- 🤖 **Bot & Automasi (Telegram / WhatsApp)** — mulai Rp300rb
-- 🧠 **AI Agent & Chatbot** — mulai Rp750rb
-- 🎬 **Video Shorts Animasi AI** — mulai Rp75rb/video
-
-📩 Hubungi saya lewat **GitHub** — balas cepat, kerja sampai jadi.
+Hubungi saya lewat email **krilinnn555@gmail.com** atau lewat GitHub.
 
 ---
 
