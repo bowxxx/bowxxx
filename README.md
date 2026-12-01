@@ -1,12 +1,11 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=200&section=header&text=Krilin%20%40bowxxx&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Agent%20Builder%20%E2%80%A2%20Game%20Developer%20%E2%80%A2%20YouTube%20Creator&descAlignY=58&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=200&section=header&text=Krilin%20%40bowxxx&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Agent%20Builder%20%E2%80%A2%20Game%20Developer&descAlignY=58&descSize=18)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Krilin+from+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;I+build+AI+agents%2C+games+%26+tools;57%2B+public+repos+%E2%80%A2+TypeScript+%E2%80%A2+JavaScript+%E2%80%A2+Python;I+make+AI+animation+Shorts+on+YouTube+%F0%9F%8E%AC)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Krilin+from+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;I+build+AI+agents%2C+games+%26+tools;57%2B+public+repos+%E2%80%A2+TypeScript+%E2%80%A2+JavaScript+%E2%80%A2+Python)](https://git.io/typing-svg)
 
 [![GitHub followers](https://img.shields.io/github/followers/bowxxx?style=for-the-badge&logo=github&color=0ea5e9)](https://github.com/bowxxx?tab=followers)
 [![Repos](https://img.shields.io/badge/Repos-57%2B_public-6366f1?style=for-the-badge&logo=github)](https://github.com/bowxxx?tab=repositories)
-[![YouTube](https://img.shields.io/badge/YouTube-CINEGRIM-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@CINEGRIM-INDONESIA)
 [![Available for freelance](https://img.shields.io/badge/Available-For_Freelance-22c55e?style=for-the-badge&logo=handshake)](https://github.com/bowxxx?tab=repositories)
 [![Indonesia](https://img.shields.io/badge/From-Indonesia-ff0000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2Zz48L3N2Zz4=)](https://github.com/bowxxx)
 
@@ -19,7 +18,6 @@
 > **Krilin — @bowxxx · Indonesia 🇮🇩**
 >
 > Saya membangun **AI agents, game web, dan tools yang cepat** — dari nol, sampai bisa dipakai.
-> Di luar coding, saya bikin **animasi AI POV Shorts** di YouTube **CINEGRIM** 🎬
 >
 > 💼 **Open for freelance** — website, game web, bot & automasi, AI agent, dan video Shorts AI.
 > ⚡ Fokus: TypeScript / JavaScript / Python · Node.js · HTML5 Canvas · AI agents
@@ -81,20 +79,6 @@
 
 ---
 
-### 🎬 YouTube — CINEGRIM
-
-<div align="center">
-
-**🎥 [@CINEGRIM-INDONESIA](https://www.youtube.com/@CINEGRIM-INDONESIA) — “Coba Bayangin • Fakta Unik • Misteri Dunia”**
-
-Animasi AI POV Shorts — 100% original, dari tema → script → voiceover → animasi → upload.
-
-[![CINEGRIM](https://img.shields.io/badge/▶_Watch-CINEGRIM_on_YouTube-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@CINEGRIM-INDONESIA)
-
-</div>
-
----
-
 ### 💼 Freelance — Hire Me
 
 Saya terima jasa dari rumah, kerja remote:
@@ -106,7 +90,7 @@ Saya terima jasa dari rumah, kerja remote:
 - 🧠 **AI Agent & Chatbot** — mulai Rp750rb
 - 🎬 **Video Shorts Animasi AI** — mulai Rp75rb/video
 
-📩 Hubungi saya lewat **GitHub** atau **YouTube CINEGRIM** — balas cepat, kerja sampai jadi.
+📩 Hubungi saya lewat **GitHub** — balas cepat, kerja sampai jadi.
 
 ---
 
